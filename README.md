@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Miguel 👋
 
-<!--
-**miguel-marquez-dev/miguel-marquez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador **Backend Jr** e Ingeniero en Sistemas Computacionales (TecNM), en Tlaxcala, México.
+Me gusta construir APIs seguras y bien probadas, y diseñar bases de datos que protejan los datos por sí mismas.
 
-Here are some ideas to get you started:
+- 💼 Experiencia en un SaaS multiempresa con **Java, Spring Boot y PostgreSQL** (Row Level Security).
+- 🔭 Ahora mismo: proyectos de portafolio con Spring Boot y Laravel.
+- 🎯 Busco mi primer puesto de tiempo completo como desarrollador backend (presencial, híbrido o remoto).
+- 📫 marquez.miguel.dev@gmail.com · 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+**Backend:** Java · Spring Boot · Spring Security · PHP · Laravel · Python
+**Bases de datos:** PostgreSQL · MySQL · Flyway
+**Frontend:** React · JavaScript
+**Herramientas:** Git · Docker · GitHub Actions · Postman · Swagger
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [reservas-api](https://github.com/miguel-marquez-dev/reservas-api) | API multiempresa para agendar citas, con aislamiento de datos por Row Level Security, JWT y pruebas de integración | Java 21, Spring Boot, PostgreSQL, Docker |
+| mesa-de-ayuda *(en construcción)* | Sistema de tickets de soporte con roles, estados y asignación | Laravel, MySQL, React |
